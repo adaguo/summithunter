@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login to Summit Hunter to register for events and manage your profile.">
+    <title>Login - Summit Hunter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <a href="index.html" class="logo">Summit Hunter</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html" class="btn-login">Login</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-content" style="padding: 60px 20px;">
+            <div class="container">
+                <div class="login-container">
+                    <h1>Login to Summit Hunter</h1>
+                    <p class="login-subtitle">Sign in to register for events, manage your profile, and connect with our community.</p>
+
+                    <div class="login-benefits">
+                        <h3>Why create an account?</h3>
+                        <ul>
+                            <li>Quick event registration with saved information</li>
+                            <li>View your upcoming events and past activities</li>
+                            <li>Receive personalized event recommendations</li>
+                            <li>Track your volunteer hours and impact</li>
+                        </ul>
+                    </div>
+
+                    <div class="openid-login">
+                        <h2>Sign in with OpenID</h2>
+                        <p>Use your existing account from one of these providers:</p>
+
+                        <div class="openid-providers">
+                            <button class="openid-btn google-btn" onclick="loginWithOpenID('google')">
+                                <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.717v2.258h2.908c1.702-1.567 2.684-3.874 2.684-6.615z" fill="#4285F4"/>
+                                    <path d="M9.003 18c2.43 0 4.467-.806 5.956-2.184l-2.908-2.258c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.96v2.332C2.44 15.983 5.485 18 9.003 18z" fill="#34A853"/>
+                                    <path d="M3.964 10.712c-.18-.54-.282-1.117-.282-1.71 0-.593.102-1.17.282-1.71V4.96H.957C.347 6.175 0 7.55 0 9.002c0 1.452.348 2.827.957 4.042l3.007-2.332z" fill="#FBBC05"/>
+                                    <path d="M9.003 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.464.891 11.426 0 9.003 0 5.485 0 2.44 2.017.96 4.958L3.967 7.29c.708-2.127 2.692-3.71 5.036-3.71z" fill="#EA4335"/>
+                                </svg>
+                                Continue with Google
+                            </button>
+
+                            <button class="openid-btn github-btn" onclick="loginWithOpenID('github')">
+                                <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                    <path d="M9 0C4.03 0 0 4.03 0 9c0 3.98 2.58 7.35 6.15 8.54.45.08.62-.2.62-.44v-1.54c-2.5.54-3.03-1.21-3.03-1.21-.41-1.04-1-1.32-1-1.32-.82-.56.06-.55.06-.55.9.07 1.38.93 1.38.93.8 1.38 2.1.98 2.62.75.08-.58.31-.98.57-1.2-2-.23-4.1-1-4.1-4.45 0-.98.35-1.79.93-2.42-.09-.23-.4-1.14.09-2.38 0 0 .76-.24 2.48.92a8.6 8.6 0 0 1 2.26-.3c.77 0 1.54.1 2.26.3 1.72-1.16 2.48-.92 2.48-.92.49 1.24.18 2.15.09 2.38.58.63.93 1.44.93 2.42 0 3.46-2.1 4.22-4.11 4.44.32.28.61.83.61 1.67v2.47c0 .24.17.52.63.43A9.01 9.01 0 0 0 18 9c0-4.97-4.03-9-9-9z"/>
+                                </svg>
+                                Continue with GitHub
+                            </button>
+
+                            <button class="openid-btn microsoft-btn" onclick="loginWithOpenID('microsoft')">
+                                <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill="#F25022" d="M0 0h8.5v8.5H0z"/>
+                                    <path fill="#00A4EF" d="M9.5 0H18v8.5H9.5z"/>
+                                    <path fill="#7FBA00" d="M0 9.5h8.5V18H0z"/>
+                                    <path fill="#FFB900" d="M9.5 9.5H18V18H9.5z"/>
+                                </svg>
+                                Continue with Microsoft
+                            </button>
+
+                            <button class="openid-btn custom-openid-btn" onclick="showCustomOpenIDForm()">
+                                <svg width="18" height="18" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                                    <path d="M9 0C4.03 0 0 4.03 0 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16.2c-3.97 0-7.2-3.23-7.2-7.2S5.03 1.8 9 1.8s7.2 3.23 7.2 7.2-3.23 7.2-7.2 7.2z"/>
+                                    <circle cx="9" cy="6" r="1.5"/>
+                                    <circle cx="9" cy="12" r="1.5"/>
+                                    <circle cx="13.5" cy="9" r="1.5"/>
+                                    <circle cx="4.5" cy="9" r="1.5"/>
+                                </svg>
+                                Use Custom OpenID Provider
+                            </button>
+                        </div>
+
+                        <div id="custom-openid-form" class="custom-openid-form" style="display: none;">
+                            <h3>Enter Your OpenID URL</h3>
+                            <form onsubmit="submitCustomOpenID(event)">
+                                <div class="form-group">
+                                    <label for="openid-url">OpenID Provider URL</label>
+                                    <input
+                                        type="url"
+                                        id="openid-url"
+                                        name="openid-url"
+                                        placeholder="https://your-openid-provider.com"
+                                        required
+                                    >
+                                    <small>Enter the URL of your OpenID provider</small>
+                                </div>
+                                <div style="display: flex; gap: 1rem;">
+                                    <button type="submit" class="btn btn-primary">Continue</button>
+                                    <button type="button" class="btn btn-outline" onclick="hideCustomOpenIDForm()">Cancel</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="login-divider">
+                        <span>or</span>
+                    </div>
+
+                    <div class="guest-access">
+                        <h3>Continue as Guest</h3>
+                        <p>You can browse events and contact us without an account, but you'll need to login to register for events.</p>
+                        <a href="events.html" class="btn btn-outline">Browse Events</a>
+                    </div>
+
+                    <div class="login-footer">
+                        <p>By signing in, you agree to our community guidelines and privacy practices.</p>
+                        <p>Having trouble? <a href="contact.html">Contact us for help</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Summit Hunter</h4>
+                    <p>501(c)(3) Nonprofit Organization<br>Established May 2017<br>Greater Seattle Area</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="get-involved.html">Get Involved</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Stay Connected</h4>
+                    <p>Join our email list for updates on events and volunteer opportunities.</p>
+                    <a href="contact.html" class="btn btn-small">Subscribe</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Summit Hunter. All rights reserved. | <a href="mailto:info@summithunter.org">info@summithunter.org</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="openid-auth.js"></script>
+</body>
+</html>

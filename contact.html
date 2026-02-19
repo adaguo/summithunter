@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Summit Hunter for questions about events, volunteer opportunities, donations, or general inquiries.">
+    <title>Contact Us - Summit Hunter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <a href="index.html" class="logo">Summit Hunter</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html" class="btn-login">Login</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>We'd love to hear from you</p>
+            </div>
+        </section>
+
+        <section class="page-content">
+            <div class="container">
+                <div style="max-width: 800px; margin: 0 auto;">
+                    <h2>Get in Touch</h2>
+                    <p>Whether you have questions about upcoming events, want to volunteer, or just want to learn more about Summit Hunter, we're here to help.</p>
+
+                    <div class="impact-card">
+                        <h3>Email</h3>
+                        <p>For general inquiries, event registration, volunteer opportunities, or partnership questions:</p>
+                        <p><strong><a href="mailto:info@summithunter.org">info@summithunter.org</a></strong></p>
+                        <p>We typically respond within 2-3 business days.</p>
+                    </div>
+
+                    <div class="impact-card">
+                        <h3>Location</h3>
+                        <p>We're based in the Greater Seattle area. Our events and activities take place throughout the Pacific Northwest, including Mount Rainier National Park and surrounding public lands.</p>
+                    </div>
+
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+
+                    <form action="#" method="post" style="margin-top: 2rem;">
+                        <div class="form-group">
+                            <label for="name">Name <span style="color: var(--accent-color);">*</span></label>
+                            <input type="text" id="name" name="name" required aria-required="true">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email <span style="color: var(--accent-color);">*</span></label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject <span style="color: var(--accent-color);">*</span></label>
+                            <select id="subject" name="subject" required aria-required="true">
+                                <option value="">Select a topic</option>
+                                <option value="event">Event Registration</option>
+                                <option value="volunteer">Volunteer Opportunities</option>
+                                <option value="donation">Donations</option>
+                                <option value="partnership">Partnership Inquiry</option>
+                                <option value="general">General Question</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message <span style="color: var(--accent-color);">*</span></label>
+                            <textarea id="message" name="message" required aria-required="true"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" name="subscribe" value="yes" style="width: auto; margin-right: 0.5rem;">
+                                Subscribe to our email list for event updates and volunteer opportunities
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+
+                    <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--text-light);">
+                        <span style="color: var(--accent-color);">*</span> Required fields
+                    </p>
+
+                    <h2 style="margin-top: 4rem;">Frequently Asked Questions</h2>
+
+                    <div class="program-card">
+                        <h3>How do I register for an event?</h3>
+                        <p>Visit our <a href="events.html">Events page</a> to see upcoming activities. Each event listing includes a registration link. You can also email us directly at info@summithunter.org to sign up.</p>
+                    </div>
+
+                    <div class="program-card">
+                        <h3>Do I need experience to volunteer?</h3>
+                        <p>No prior experience is needed for most volunteer opportunities. We provide training and guidance for stewardship projects. Some specialized roles like trip leading or workshop instruction do require relevant skills.</p>
+                    </div>
+
+                    <div class="program-card">
+                        <h3>Is Summit Hunter only for Asian communities?</h3>
+                        <p>While our mission centers on Asian outdoor communities, all events and programs are open to anyone who shares our values of stewardship, inclusion, and environmental sustainability.</p>
+                    </div>
+
+                    <div class="program-card">
+                        <h3>How can my company partner with Summit Hunter?</h3>
+                        <p>We welcome partnerships with businesses that share our mission. Contact us to discuss sponsorship opportunities, matching gift programs, or other ways to collaborate.</p>
+                    </div>
+
+                    <div class="program-card">
+                        <h3>Where can I see your Chinese-language publications?</h3>
+                        <p>Our Chinese-language content is shared through our community networks and email list. Subscribe to our mailing list to receive updates when new content is published.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Summit Hunter</h4>
+                    <p>501(c)(3) Nonprofit Organization<br>Established May 2017<br>Greater Seattle Area</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="get-involved.html">Get Involved</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Stay Connected</h4>
+                    <p>Join our email list for updates on events and volunteer opportunities.</p>
+                    <a href="contact.html" class="btn btn-small">Subscribe</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Summit Hunter. All rights reserved. | <a href="mailto:info@summithunter.org">info@summithunter.org</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

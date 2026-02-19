@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join Summit Hunter for volunteer trips, skill-sharing workshops, and outdoor events in the Greater Seattle area.">
+    <title>Events - Summit Hunter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <a href="index.html" class="logo">Summit Hunter</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="get-involved.html">Get Involved</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html" class="btn-login">Login</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Upcoming Events</h1>
+                <p>Join us for volunteer trips, workshops, and community gatherings</p>
+            </div>
+        </section>
+
+        <section class="page-content">
+            <div class="container">
+                <p>All events are open to community members and allies who share our commitment to environmental stewardship and inclusive outdoor recreation. No prior experience is required unless noted.</p>
+
+                <div class="login-notice">
+                    <p><strong>Quick Registration:</strong> <a href="login.html">Login with your account</a> for easy event registration with saved information. Don't have an account? You can still register by contacting us directly.</p>
+                </div>
+
+                <h2>Current Events</h2>
+                <div class="event-list">
+                    <div class="event-card">
+                        <h3>Trail Maintenance at Mount Rainier National Park</h3>
+                        <p class="event-date">Saturday, March 15, 2026 | 8:00 AM - 4:00 PM</p>
+                        <div class="event-details">
+                            <p><strong>Location:</strong> Mount Rainier National Park, meeting point at Paradise parking lot</p>
+                            <p><strong>What to bring:</strong> Work gloves, sturdy boots, water, lunch, and sun protection</p>
+                            <p><strong>Description:</strong> Join our volunteer crew to help maintain trails in the Paradise area. We'll be clearing drainage ditches, removing fallen branches, and performing general trail upkeep. All tools and training provided by park staff.</p>
+                            <p><strong>Registration:</strong> Limited to 15 participants. Contact us to sign up.</p>
+                        </div>
+                        <a href="login.html" class="btn btn-primary" onclick="handleEventRegistration(event, 'trail-maintenance')">Register for This Event</a>
+                    </div>
+
+                    <div class="event-card">
+                        <h3>Ski and Snowboard Maintenance Workshop</h3>
+                        <p class="event-date">Sunday, March 23, 2026 | 2:00 PM - 5:00 PM</p>
+                        <div class="event-details">
+                            <p><strong>Location:</strong> Community workshop space (address provided upon registration)</p>
+                            <p><strong>What to bring:</strong> Your skis or snowboard if you want hands-on practice</p>
+                            <p><strong>Description:</strong> Learn essential maintenance skills to keep your winter gear in top condition. We'll cover waxing, edge tuning, base repair, and storage best practices. Instruction in English and Chinese available.</p>
+                            <p><strong>Registration:</strong> Free for community members. Space limited to 20 participants.</p>
+                        </div>
+                        <a href="login.html" class="btn btn-primary" onclick="handleEventRegistration(event, 'trail-maintenance')">Register for This Event</a>
+                    </div>
+
+                    <div class="event-card">
+                        <h3>Big Wall Climbing Techniques Seminar</h3>
+                        <p class="event-date">Saturday, April 12, 2026 | 10:00 AM - 3:00 PM</p>
+                        <div class="event-details">
+                            <p><strong>Location:</strong> Local climbing gym (address provided upon registration)</p>
+                            <p><strong>Prerequisites:</strong> Basic climbing experience and comfort with heights required</p>
+                            <p><strong>What to bring:</strong> Climbing shoes, harness, helmet. Technical gear provided.</p>
+                            <p><strong>Description:</strong> Learn the fundamentals of big wall climbing from experienced climbers. Topics include aid climbing basics, hauling systems, anchor building, and multi-day planning. This seminar is taught by community members with extensive big wall experience.</p>
+                            <p><strong>Registration:</strong> $20 suggested donation to cover gym rental. Limited to 12 participants.</p>
+                        </div>
+                        <a href="login.html" class="btn btn-primary" onclick="handleEventRegistration(event, 'trail-maintenance')">Register for This Event</a>
+                    </div>
+
+                    <div class="event-card">
+                        <h3>Spring Community Hike</h3>
+                        <p class="event-date">Sunday, April 27, 2026 | 9:00 AM - 2:00 PM</p>
+                        <div class="event-details">
+                            <p><strong>Location:</strong> Rattlesnake Ledge Trail (meeting point at trailhead)</p>
+                            <p><strong>Difficulty:</strong> Moderate, 4 miles roundtrip, 1,160 feet elevation gain</p>
+                            <p><strong>What to bring:</strong> Hiking boots, layers, water, snacks, and the Ten Essentials</p>
+                            <p><strong>Description:</strong> Join fellow community members for a spring hike with spectacular views of Rattlesnake Lake. This is a great opportunity to meet new people, practice hiking skills, and enjoy the outdoors together. All fitness levels welcome, though participants should be comfortable with moderate elevation gain.</p>
+                            <p><strong>Registration:</strong> Free. Please sign up so we can share carpool information.</p>
+                        </div>
+                        <a href="login.html" class="btn btn-primary" onclick="handleEventRegistration(event, 'trail-maintenance')">Register for This Event</a>
+                    </div>
+                </div>
+
+                <h2>Event Types</h2>
+                <div class="programs-grid">
+                    <div class="program-card">
+                        <h3>Volunteer Trips</h3>
+                        <p>Stewardship projects at Mount Rainier and other public lands. Activities include trail maintenance, habitat restoration, and cleanup efforts. Tools and training provided.</p>
+                    </div>
+                    <div class="program-card">
+                        <h3>Skill-Sharing Workshops</h3>
+                        <p>Free or low-cost workshops on topics like equipment maintenance, navigation, first aid, and technical climbing skills. Taught by experienced community members.</p>
+                    </div>
+                    <div class="program-card">
+                        <h3>Group Outings</h3>
+                        <p>Casual hikes, ski tours, and climbing trips that bring the community together for outdoor recreation. All experience levels welcome.</p>
+                    </div>
+                </div>
+
+                <h2>Stay Updated</h2>
+                <p>New events are added regularly. Join our email list to receive notifications about upcoming events, registration deadlines, and last-minute trip opportunities.</p>
+                <a href="contact.html" class="btn btn-primary">Join Our Email List</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Summit Hunter</h4>
+                    <p>501(c)(3) Nonprofit Organization<br>Established May 2017<br>Greater Seattle Area</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="get-involved.html">Get Involved</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Stay Connected</h4>
+                    <p>Join our email list for updates on events and volunteer opportunities.</p>
+                    <a href="contact.html" class="btn btn-small">Subscribe</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Summit Hunter. All rights reserved. | <a href="mailto:info@summithunter.org">info@summithunter.org</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
